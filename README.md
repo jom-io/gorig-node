@@ -61,3 +61,9 @@ register.Server("OrderSample").
 ```
 5) 像平常一样启动 gorig；体验示例可运行 `go run ./_cmd`。  
 6) 调试可直连节点：`POST /{service}/{method}`。  
+
+## License · 许可证
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) applies to this version. Earlier releases retain their original licenses.
+
+本版本采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。此前发布的版本保留原有许可。
